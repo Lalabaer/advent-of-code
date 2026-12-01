@@ -35,3 +35,7 @@ export const inputToGrid = (input: string): string[][] => {
         .split('\n')
         .map((line) => line.split(''))
 }
+
+export const gridToString = (grid: string[][]): string => {
+    return grid.map((row) => row.join('')).join('\n')
+}
